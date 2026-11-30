@@ -1,0 +1,5 @@
+{
+  "entity.helimod.heli": "Helicopter",
+  "item.helimod.heli_spawn_egg": "Helicopter Spawn Egg",
+  "message.helimod.controls": "WASD - fly, Space - up, Ctrl - down, Left Click - fire, Shift - dismount"
+}

@@ -1,0 +1,5 @@
+{
+  "entity.helimod.heli": "Вертолёт",
+  "item.helimod.heli_spawn_egg": "Яйцо призыва вертолёта",
+  "message.helimod.controls": "WASD - лететь, Пробел - вверх, Ctrl - вниз, ЛКМ - выстрел, Shift - слезть"
+}
